@@ -37,7 +37,7 @@ The recommended size for all images are **1100x1100** .
 * Light = **2**
 
 **Example info.plist**
-`
+```objc
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
@@ -48,4 +48,4 @@ The recommended size for all images are **1100x1100** .
 	<integer>1</integer>
 </dict>
 </plist>
-`
+```
