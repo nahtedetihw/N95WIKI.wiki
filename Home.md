@@ -5,14 +5,14 @@
 
 ### Mask album artwork images in Apple Music!
 
-### N95 is only compatible with iOS 13.
+* N95 is only compatible with iOS 13.
 
-## Dependencies
-### which are required in order to install N95:
+**Dependencies**
+* which are required in order to install N95:
 
 * Cephei - `https://repo.chariz.com`
 
-## Follow
+**Follow**
 
 * [**ETHN**](https://twitter.com/ethanwhited) - follow me for more up to date info, or ask me anything.
 
