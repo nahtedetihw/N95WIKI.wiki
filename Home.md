@@ -3,7 +3,8 @@
 
 # **N95** 
 
-## Mask album artwork images in Apple Music!
+### Mask album artwork images in Apple Music!
+
 ### N95 is only compatible with iOS 13.
 
 ## Dependencies
