@@ -1,0 +1,49 @@
+The bundle contains: Mask, Overlay, Underlay, BlurMask, info.plist
+
+**note** not all of these items are required
+
+The recommended size for all images are **1100x1100** .
+
+## Let's get started.
+
+**Mask**
+> Mask.png
+* The Mask is used to define the part of the artwork that will show
+* The image will be black and transparent: black is the part that will display the artwork, transparent is the part that will not show up
+
+**Overlay**
+> Overlay.png
+* The Overlay is used to display a separate image above the artwork
+* The image can be in color
+
+**Underlay**
+> Underlay.png
+* The Underlay is used to display a separate image underneath the artwork
+* The image can be in color
+
+**BlurMask**
+> BlurMask.png
+* The BlurMask is used to display a blur effect view underneath all images
+* The image will be black and transparent: black is the part that will display the artwork, transparent is the part that will not show up
+* The blur effect style will need to be defined in the info.plist
+
+**info**
+> info.plist
+* The info.plist is used to obtain information like author & blurEffect
+* author is used to define the theme creator's name which will be presented inside the theme picker of N95 settings
+* blurEffect will allow the theme creator to choose between none, dark or light
+* None = **0**
+* Dark = **1**
+* Light = **2**
+
+**Example info.plist**
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>author</key>
+	<string>Ethan Whited</string>
+	<key>blurEffect</key>
+	<integer>1</integer>
+</dict>
+</plist>
