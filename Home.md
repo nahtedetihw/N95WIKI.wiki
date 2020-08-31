@@ -19,4 +19,4 @@
 
 * [**Email**](mailto:ethanwhited2208@gmail.com) - open to any questions or concerns.
 
-You can get it from [Twickd Repo](https://repo.twickd.com)
+You can get it from `https://repo.twickd.com`
