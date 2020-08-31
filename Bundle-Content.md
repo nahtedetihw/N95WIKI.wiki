@@ -1,6 +1,6 @@
 The bundle contains: Mask, Overlay, Underlay, BlurMask, info.plist
 
-**note** not all of these items are required
+**Note:** Not all of these items are required
 
 The recommended size for all images are **1100x1100** .
 
