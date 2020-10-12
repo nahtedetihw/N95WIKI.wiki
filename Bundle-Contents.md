@@ -29,9 +29,10 @@ The recommended size for all images are **1100x1100** .
 
 **info**
 > info.plist
-* The info.plist is used to obtain information like author & blurEffect
-* author is used to define the theme creator's name which will be presented inside the theme picker of N95 settings
-* blurEffect will allow the theme creator to choose between none, dark or light
+* The info.plist is used to obtain information like author, suggestor & blurEffect
+* **author** is used to define the theme creator's name which will be presented inside the theme picker of N95 settings
+* **suggestor** is used to define the name of the person who suggested a theme for you to make
+* **blurEffect** will allow the theme creator to choose between none, dark or light
 * `None = 0`
 * `Dark = 1`
 * `Light = 2`
