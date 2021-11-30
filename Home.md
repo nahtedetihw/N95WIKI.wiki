@@ -5,7 +5,7 @@
 
 ## Mask album artwork images in Apple Music!
 
-### N95 is only compatible with iOS 13.
+### N95 is only compatible with iOS 13 & 14.
 
 ## Third-Party app support
 * Apple Music
@@ -16,14 +16,18 @@
 * Deezer
 * Marvis Pro
 * Anghami
+* Podcasts
 
 ## Third-Party tweak support
 * Next Up 2
 * Flow
 * Quart
+* MusicBackground
+* ReachPlayer
 
 ## More Themes!
-* [**N95ThemePack**](https://repo.twickd.com/package/com.twickd.ethan-whited.n95themepack) - Grab the N95ThemePack for many more high quality custom themes
+* [N95ThemePack](https://repo.packix.com/package/com.nahtedetihw.n95themepack/) - Grab the N95ThemePack for many more high quality custom themes
+* [N95ThemePackV2](https://repo.packix.com/package/com.nahtedetihw.n95themepackv2/) - Grab the 2nd version of the N95ThemePack for even more themes
 
 ## Dependencies
 ### which are required in order to install N95:
@@ -35,15 +39,13 @@
 
 ### Go here to learn all about creating themes for N95!
 
-[**N95 WIKI**](https://github.com/nahtedetihw/N95WIKI/wiki)
+[N95 WIKI](https://github.com/nahtedetihw/N95WIKI/wiki)
 
 
 ### Follow
 
-* [**ETHN**](https://twitter.com/ethanwhited) - follow me for more up to date info, or ask me anything.
+* [ETHN](https://twitter.com/ethanwhited) - follow me for more up to date info, or ask me anything.
 
-* [**MTAC**](https://twitter.com/MTAC8) - follow MTAC and checkout his tweak Lynx
+* [MTAC](https://twitter.com/MTAC8) - follow MTAC and checkout his tweak Lynx
 
-* [**Email**](mailto:ethanwhited2208@gmail.com) - open to any questions or concerns.
-
-* [**Repo**](https://repo.twickd.com) - Repo containing N95
+* [Email](mailto:ethanwhited2208@gmail.com) - open to any questions or concerns.
