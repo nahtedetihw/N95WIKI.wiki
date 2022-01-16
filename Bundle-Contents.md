@@ -4,8 +4,6 @@ The bundle contains: Mask, Overlay, Underlay, BlurMask, info.plist
 
 The recommended size for all images are **1100x1100** .
 
-### Let's get started.
-
 ## Mask
 > Mask.png
 * The Mask is used to define the part of the artwork that will show
