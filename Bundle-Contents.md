@@ -1,4 +1,4 @@
-The bundle contains: Mask, Overlay, Underlay, BlurMask, info.plist
+The bundle contains: [Mask](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#mask), Overlay, Underlay, BlurMask, info.plist
 
 **Note:** Not all of these items are required
 
