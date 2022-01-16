@@ -42,11 +42,11 @@ The recommended size for all images are **1100x1100** .
 <plist version="1.0">
 	<dict>
 		<key>author</key>
-		<string>Ethan Whited</string>
+			<string>Ethan Whited</string>
 		<key>suggestor</key>
-		<string>Ethan Whited</string>
+			<string>Ethan Whited</string>
 		<key>blurEffect</key>
-		<integer>1</integer>
+			<integer>1</integer>
 	</dict>
 </plist>
 ```
