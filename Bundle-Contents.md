@@ -1,3 +1,12 @@
+## Bundle
+> /Library/Application Support/N95/THEMENAME.bundle
+* The bundle is the folder that contains all of your images and info.plist file.
+* The name of this bundle is what will show up in the N95 Theme Picker
+* Including it in your deb project you would need to put it in
+```
+PROJECTFOLDER/layout/Library/Application Support/N95/THEMENAME.bundle
+```
+
 The bundle contains: [Mask](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#mask), [Overlay](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#overlay), [Underlay](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#underlay), [BlurMask](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#blurmask), [info.plist](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#info)
 
 **Note:** Not all of these items are required
