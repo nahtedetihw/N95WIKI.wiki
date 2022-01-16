@@ -43,7 +43,7 @@ The recommended size for all images are **1100x1100** .
 <dict>
 	<key>author</key>
 	<string>Ethan Whited</string>
-<key>suggestor</key>
+	<key>suggestor</key>
 	<string>Ethan Whited</string>
 	<key>blurEffect</key>
 	<integer>1</integer>
