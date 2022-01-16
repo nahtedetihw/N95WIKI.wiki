@@ -1,4 +1,4 @@
-The bundle contains: [Mask](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#mask), [Overlay](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#overlay), [Underlay](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#underlay), [BlurMask](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#blurmask), info.plist
+The bundle contains: [Mask](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#mask), [Overlay](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#overlay), [Underlay](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#underlay), [BlurMask](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#blurmask), [info.plist](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-Contents#info)
 
 **Note:** Not all of these items are required
 
