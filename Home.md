@@ -17,6 +17,7 @@
 * Marvis Pro
 * Anghami
 * Podcasts
+* CarPlay
 
 ## Third-Party tweak support
 * Next Up 2
@@ -24,6 +25,8 @@
 * Quart
 * MusicBackground
 * ReachPlayer
+* LandscapeMusic
+* Dodo
 
 ## More Themes!
 * [N95ThemePack](https://repo.packix.com/package/com.nahtedetihw.n95themepack/) - Grab the N95ThemePack for many more high quality custom themes
