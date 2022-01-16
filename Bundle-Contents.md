@@ -52,3 +52,7 @@ Themes can become very hefty, so my recommendation would be to compress all of t
 	</dict>
 </plist>
 ```
+
+## Example theme
+> ModernBlur.bundle
+* You can download an example theme [here](https://www.dropbox.com/s/nl3s8jxboto9hjf/ModernBlur.bundle.zip?dl=0)
