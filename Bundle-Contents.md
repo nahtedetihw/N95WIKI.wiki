@@ -40,13 +40,13 @@ The recommended size for all images are **1100x1100** .
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
-<dict>
-	<key>author</key>
-	<string>Ethan Whited</string>
-	<key>suggestor</key>
-	<string>Ethan Whited</string>
-	<key>blurEffect</key>
-	<integer>1</integer>
-</dict>
+	<dict>
+		<key>author</key>
+		<string>Ethan Whited</string>
+		<key>suggestor</key>
+		<string>Ethan Whited</string>
+		<key>blurEffect</key>
+		<integer>1</integer>
+	</dict>
 </plist>
 ```
