@@ -24,7 +24,7 @@ Themes can become very hefty, so my recommendation would be to compress all of t
 ## BlurMask
 > BlurMask.png
 * The BlurMask is used to display a blur effect view underneath all images
-* The image will be black and transparent: black is the part that will display the artwork, transparent is the part that will not show up
+* The image will be black and transparent: black is the part that will display the blur, transparent is the part that will not show up
 * The blur effect style will need to be defined in the info.plist
 
 ## info
