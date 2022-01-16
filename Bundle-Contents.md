@@ -3,6 +3,7 @@ The bundle contains: [Mask](https://github.com/nahtedetihw/N95WIKI/wiki/Bundle-C
 **Note:** Not all of these items are required
 
 The recommended size for all images are **1100x1100** .
+Themes can become very hefty, so my recommendation would be to compress all of the images in your theme using a service like [TinyPNG](https://tinypng.com)
 
 ## Mask
 > Mask.png
